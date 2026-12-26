@@ -1,0 +1,1 @@
+{"buildCommand":"mkdir -p _site/assets && cp index.html _site/ && for f in assets/*.b64; do base64 -d \"$f\" > \"_site/assets/$(basename \"$f\" .b64)\"; done","outputDirectory":"_site"}

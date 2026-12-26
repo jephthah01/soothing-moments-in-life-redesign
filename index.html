@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light"><link rel="icon" href="data:,">
+<title>Soothing Moments In Life — Handmade in Tallahassee</title>
+<meta name="description" content="Small-batch handmade soaps, soy candles, sugar scrubs, shea body creams, aroma stones, bath bombs and greeting cards, made by hand in Tallahassee, Florida.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf8f1;--paper:#fffdf8;--ink:#2a2f28;--green:#263a2e;--green2:#35503f;--sage:#8aa08d;--mist:#e7e9dc;--rust:#934e2d;--rust2:#7c3f22;--tan:#c07a57;--blush:#ecdccf;--line:#ddd3c2;--gold:#b98a4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-weight:400;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.announce{background:var(--rust);color:#fff8ec;text-align:center;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px}
+.announce b{font-weight:700}.announce a{text-underline-offset:3px}
+header{position:sticky;top:0;z-index:60;background:rgba(251,248,241,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:#fff}
+.brand{flex:none}.brand strong{font-family:"Cormorant Garamond",serif;font-size:1.28rem;line-height:.95;font-weight:600;white-space:nowrap}
+.brand small{display:block;font-family:Figtree;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rust);margin-top:4px}
+.links{display:flex;gap:15px;margin-left:auto;align-items:center}
+.links a,.links button{background:none;border:0;text-decoration:none;font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;font-weight:600;padding:10px 1px;white-space:nowrap;min-height:40px}
+.links a:hover,.links button:hover{color:var(--rust)}
+.iconbtn{flex:none;white-space:nowrap;position:relative;border:1px solid var(--ink);background:transparent;border-radius:999px;min-width:44px;height:44px;padding:0 16px;font-weight:700}
+.basketbtn{background:var(--green);color:#fff;border-color:var(--green)}
+.count{position:absolute;top:-7px;right:-5px;background:var(--rust);color:#fff;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:.72rem}
+.burger{display:none}
+.hero{position:relative;overflow:hidden;background:linear-gradient(90deg,var(--cream) 0 58%,var(--mist) 58% 100%)}
+.hero:before{content:"✻";position:absolute;right:44%;top:36px;font-size:9rem;color:rgba(147,78,45,.08);line-height:1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0 84px;position:relative}
+.eyebrow{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--rust);font-weight:700;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:38px;height:1px;background:var(--rust)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:.98;margin:0}
+h1{font-size:clamp(3.4rem,7.2vw,6.6rem);letter-spacing:-.02em;margin:22px 0}
+h1 em,h2 em{color:var(--rust);font-weight:500}
+.lede{font-size:1.14rem;max-width:34rem;color:#4b5148}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;text-decoration:none;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;transition:.25s}
+.btn:hover{background:var(--rust);border-color:var(--rust);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--green)}.btn.ghost:hover{color:#fff}
+.btn.rust{background:var(--rust);border-color:var(--rust)}.btn.rust:hover{background:var(--green)}
+.hero-meta{display:flex;gap:0;margin-top:44px;border-top:1px solid var(--line);max-width:620px}
+.hero-meta div{padding:16px 22px 0 0;margin-right:22px}.hero-meta b{font-family:"Cormorant Garamond",serif;font-size:1.7rem;display:block;line-height:1;color:var(--green)}
+.hero-meta span{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:#6a7065}
+.collage{position:relative;min-height:640px}
+.arch{position:absolute;overflow:hidden;border-radius:999px 999px 18px 18px;border:6px solid var(--paper);box-shadow:0 30px 70px rgba(38,58,46,.22)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch.main{width:68%;height:600px;right:4%;top:0}
+.arch.small{width:42%;height:330px;left:0;bottom:18px;border-radius:18px;transform:rotate(-3deg)}
+.badge{position:absolute;left:8%;top:26px;width:118px;height:118px;border-radius:50%;object-fit:cover;border:5px solid var(--paper);box-shadow:0 16px 36px rgba(0,0,0,.2);z-index:3}
+.price-chip{position:absolute;right:0;bottom:54px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(38,58,46,.16);z-index:3}
+.price-chip b{font-family:"Cormorant Garamond",serif;font-size:1.35rem;color:var(--rust)}
+.price-chip span{display:block;font-size:.78rem;color:#666}
+.marquee{background:var(--green);color:#f3ead9;overflow:hidden;padding:14px 0;font-family:"Cormorant Garamond",serif;font-size:1.25rem;letter-spacing:.08em;white-space:nowrap}
+.marquee div{display:inline-block;animation:slide 34s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:44px}
+h2{font-size:clamp(2.6rem,5vw,4.6rem);margin-top:16px}
+.sec-head p{max-width:26rem;color:#555c52;margin:0}
+.rituals{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ritual{position:relative;border-radius:20px;overflow:hidden;min-height:360px;text-decoration:none;color:#fff;border:0;padding:0;text-align:left;background:var(--green)}
+.ritual:nth-child(1){grid-row:span 2;min-height:560px}.ritual:nth-child(6){grid-column:span 2}
+.ritual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.ritual:hover img{transform:scale(1.06)}
+.ritual:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(20,32,24,.88))}
+.ritual div{position:absolute;z-index:2;left:22px;right:22px;bottom:20px}
+.ritual h3{font-size:2rem}.ritual span{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.ritual small{display:block;opacity:.88;margin-top:4px}
+.best{background:var(--paper);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border:1px solid #e8dfd0;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(38,58,46,.14)}
+.card .ph{aspect-ratio:4/3.4;overflow:hidden;background:var(--blush);position:relative;border:0;padding:0;width:100%}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.card:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;top:14px;left:14px;background:rgba(251,248,241,.94);padding:6px 11px;border-radius:999px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--green);z-index:2}
+.tag.hot{background:var(--rust);color:#fff}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:1.55rem;line-height:1.05}.card p{margin:0;color:#5d6359;font-size:.94rem;flex:1}
+.scentline{font-size:.74rem;letter-spacing:.13em;text-transform:uppercase;color:var(--rust);font-weight:700}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.price{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:600;color:var(--green)}
+.add{border:0;background:var(--rust);color:#fff;border-radius:999px;min-height:44px;padding:11px 18px;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.add:hover{background:var(--green)}
+.story{background:var(--green);color:#f7f0e2;position:relative;overflow:hidden}
+.story-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:70px;align-items:center}
+.story .eyebrow{color:#e8b48f}.story .eyebrow:before{background:#e8b48f}
+.story h2 em{color:#e8b48f}.story p{color:#dfe4d6;font-size:1.05rem}
+.story-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.story-imgs img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.story-imgs img:first-child{grid-row:span 2;aspect-ratio:.72}.story-imgs img:not(:first-child){aspect-ratio:1.15}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.pillars div{border-top:1px solid rgba(255,255,255,.28);padding-top:16px}
+.pillars b{font-family:"Cormorant Garamond",serif;font-size:1.35rem;display:block}.pillars span{font-size:.9rem;color:#cbd4c2}
+.scents{background:linear-gradient(180deg,var(--cream),#f3eadb)}
+.scent-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:start}
+.scent-list{display:flex;flex-wrap:wrap;gap:10px}
+.scent-btn{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:12px 18px;min-height:46px;font-family:"Cormorant Garamond",serif;font-size:1.25rem}
+.scent-btn.active{background:var(--green);color:#fff;border-color:var(--green)}
+.scent-panel{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;min-height:300px}
+.scent-panel h3{font-size:2.6rem}.scent-panel p{color:#555c52}
+.mini-products{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.mini{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;text-align:left;padding:0}
+.mini img{width:100%;aspect-ratio:1;object-fit:cover}.mini div{padding:10px}.mini b{font-size:.86rem;line-height:1.25;display:block}.mini span{color:var(--rust);font-weight:700}
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--blush);border-radius:28px;overflow:hidden;border:1px solid var(--line)}
+.gift>img{width:100%;height:100%;min-height:620px;object-fit:cover}
+.gift-copy{padding:52px}
+.gift-copy h2{font-size:clamp(2.6rem,4.5vw,4.2rem)}
+.includes{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.includes li{background:rgba(255,253,248,.72);border:1px solid rgba(147,78,45,.2);border-radius:12px;padding:12px 14px;font-size:.92rem}
+.includes b{color:var(--rust)}
+.builder{display:grid;gap:10px;margin:22px 0}
+.builder label{font-size:.74rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--green)}
+.builder select{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;margin-top:5px}
+.gift-total{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(147,78,45,.3);padding-top:18px;margin-top:18px}
+.gift-total b{font-family:"Cormorant Garamond",serif;font-size:2.4rem;color:var(--rust)}
+.season{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.season-card{position:relative;border-radius:24px;overflow:hidden;min-height:460px;color:#fff;text-decoration:none}
+.season-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.season-card:after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(transparent,rgba(20,32,24,.9))}
+.season-card div{position:absolute;z-index:2;left:30px;right:30px;bottom:28px}.season-card h3{font-size:2.8rem}
+.gallery{columns:4;column-gap:16px}.gallery figure{margin:0 0 16px;break-inside:avoid;border-radius:18px;overflow:hidden;position:relative}
+.gallery img{width:100%;transition:transform .6s}.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:14px;bottom:12px;background:rgba(251,248,241,.92);padding:6px 11px;border-radius:999px;font-size:.76rem;font-weight:700}
+.custom{background:var(--paper);border-block:1px solid var(--line)}
+.custom-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.custom-card{border:1px solid var(--line);border-radius:20px;padding:30px;background:var(--cream)}
+.custom-card .num{font-family:"Cormorant Garamond",serif;font-size:2.2rem;color:var(--tan)}
+.custom-card h3{font-size:1.9rem;margin:10px 0}.custom-card p{color:#5d6359}
+.quote{text-align:center;max-width:900px;margin:auto}
+.quote blockquote{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.12;margin:24px 0}
+.quote cite{font-style:normal;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--rust);font-weight:700}
+.shop-tools{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;margin-bottom:18px}
+.shop-tools input,.shop-tools select{min-height:52px;border:1px solid var(--line);border-radius:999px;background:#fff;padding:12px 18px;width:100%}
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+.filter{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 17px;min-height:42px;font-weight:600}
+.filter.active{background:var(--rust);border-color:var(--rust);color:#fff}
+.empty{text-align:center;padding:60px 20px;border:1px dashed var(--line);border-radius:20px;color:#666}
+.journal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.post{border-top:2px solid var(--green);padding-top:20px;text-decoration:none}
+.post time{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);font-weight:700}
+.post h3{font-size:1.8rem;margin:10px 0}.post p{color:#5d6359}
+.contact{background:var(--green);color:#f7f0e2}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+.contact .eyebrow{color:#e8b48f}.contact h2 em{color:#e8b48f}.contact p{color:#dfe4d6}
+.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.ccard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:20px;text-decoration:none;min-height:118px}
+.ccard b{font-family:"Cormorant Garamond",serif;font-size:1.5rem;display:block}.ccard span{color:#cbd4c2;font-size:.92rem}
+form.enquiry{background:var(--paper);color:var(--ink);border-radius:24px;padding:32px}
+form.enquiry h3{font-size:2.2rem;margin-bottom:6px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.field{display:grid;gap:6px}.field.full{grid-column:1/-1}
+.field label{font-size:.74rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--green)}
+.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:12px;background:#fff;padding:13px 14px;min-height:50px;width:100%}
+.field textarea{min-height:130px;resize:vertical}
+.pickup{margin-top:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:22px}
+.pickup a{color:#f0c9a8}
+.newsletter{text-align:center}
+.newsletter form{display:flex;gap:10px;justify-content:center;max-width:620px;margin:28px auto 0}
+.newsletter input{flex:1;min-height:54px;border:1px solid var(--line);border-radius:999px;padding:13px 20px;background:#fff;min-width:0}
+footer{background:#1d2c22;color:#dfe4d6;padding:70px 0 34px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer h3{font-size:1.7rem;color:#fff;margin-bottom:14px}footer a{display:block;padding:6px 0;text-decoration:none;min-height:36px}footer a:hover{color:#f0c9a8}
+.foot-brand{display:flex;gap:14px;align-items:center}.foot-brand img{width:66px;height:66px;border-radius:50%;object-fit:cover}
+.legal{border-top:1px solid rgba(255,255,255,.16);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.88rem}
+.drawer-wrap{position:fixed;inset:0;z-index:90;visibility:hidden}.drawer-wrap.open{visibility:visible}
+.scrim{position:absolute;inset:0;background:rgba(24,34,27,.55);opacity:0;transition:.3s}.open .scrim{opacity:1}
+.drawer{position:absolute;right:0;top:0;height:100%;width:min(440px,100%);background:var(--paper);transform:translateX(105%);transition:.35s;display:flex;flex-direction:column;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.open .drawer{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:22px;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-size:2rem}.close{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.2rem}
+.basket-items{flex:1;overflow:auto;padding:18px 22px;display:grid;gap:16px;align-content:start}
+.bitem{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center}
+.bitem img{width:72px;height:72px;object-fit:cover;border-radius:12px}.bitem b{line-height:1.25;display:block}
+.qty{display:inline-flex;align-items:center;gap:8px;margin-top:7px}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff}
+.remove{background:none;border:0;color:var(--rust);text-decoration:underline;padding:8px;min-height:36px}
+.drawer-foot{padding:22px;border-top:1px solid var(--line)}.drawer-foot .row{display:flex;justify-content:space-between;font-size:1.05rem;margin-bottom:8px}
+.drawer-foot .btn{width:100%;margin-top:14px}.note{font-size:.86rem;color:#666;text-align:center}
+.modal-wrap{position:fixed;inset:0;z-index:95;display:none;place-items:center;padding:18px}
+.modal-wrap.open{display:grid}.modal-scrim{position:absolute;inset:0;background:rgba(24,34,27,.62)}
+.modal{position:relative;background:var(--paper);border-radius:26px;max-width:980px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr}
+.modal img.main{width:100%;height:100%;min-height:560px;object-fit:cover}
+.modal-copy{padding:38px}.modal-copy h3{font-size:3rem}.modal .close{position:absolute;right:16px;top:16px;z-index:3}
+.related{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.related button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:8px;text-align:left}.related img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--green);color:#fff;padding:14px 22px;border-radius:999px;z-index:120;transition:.35s;box-shadow:0 18px 40px rgba(0,0,0,.25);max-width:calc(100% - 32px);text-align:center}
+.toast.show{transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media(max-width:1050px){.links a:nth-child(n+5){display:none}.rituals{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.gallery{columns:3}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 32px)}.announce{font-size:.68rem}
+ .nav{gap:8px}.brand{flex:1;min-width:0;gap:8px}.brand strong{font-size:1.02rem;white-space:normal;line-height:1.02}.brand img{width:40px;height:40px;flex:none}.searchbtn{display:none}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;align-items:stretch;padding:14px 20px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.links a{display:block!important;padding:13px 4px;border-bottom:1px solid #eee3d2}
+ .burger{display:block;margin-left:0;padding:0 12px}.basketbtn{padding:0 14px}
+ .hero{background:var(--cream)}.hero-grid{grid-template-columns:1fr;padding:46px 0 56px;gap:36px}h1{font-size:3.55rem}
+ .collage{min-height:520px}.arch.main{width:78%;height:500px;right:0}.arch.small{width:48%;height:260px}.badge{width:92px;height:92px;left:0}.price-chip{bottom:16px}
+ section{padding:68px 0}.sec-head{grid-template-columns:1fr}.rituals{grid-template-columns:1fr 1fr}.ritual{min-height:270px}.ritual:nth-child(1){min-height:420px}.ritual:nth-child(6){grid-column:span 2;min-height:240px}
+ .grid{grid-template-columns:1fr 1fr;gap:14px}.card-body{padding:15px}.card h3{font-size:1.25rem}.card p{font-size:.86rem}.add{padding:10px 12px}
+ .story-grid,.scent-layout,.contact-grid,.season{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}
+ .gift{grid-template-columns:1fr}.gift>img{min-height:360px;height:360px}.gift-copy{padding:30px 22px}.includes{grid-template-columns:1fr}
+ .gallery{columns:2}.custom-grid,.journal{grid-template-columns:1fr}.shop-tools{grid-template-columns:1fr}
+ .contact-cards,.form-grid{grid-template-columns:1fr}.newsletter form{flex-direction:column}.foot{grid-template-columns:1fr}
+ .modal{grid-template-columns:1fr}.modal img.main{min-height:340px;height:340px}.modal-copy{padding:26px 22px}
+ .mini-products{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.rituals{grid-template-columns:1fr}.ritual:nth-child(6){grid-column:auto}.hero-meta{flex-wrap:wrap}.brand small{display:none}}
+</style></head>
+<body>
+<div class="announce">Free local pickup in Tallahassee · Daily 4–9 PM · <a href="#gift">Build a $35 gift basket</a></div>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Soothing Moments In Life home"><img src="assets/asset-01-7b2aabd84ff1.webp" alt="Original Soothing Moments logo"><span><strong>Soothing Moments In Life ✻</strong><small>Handmade in Tallahassee</small></span></a>
+<button class="iconbtn burger" id="burger" aria-label="Open menu">☰</button>
+<nav class="links" id="links">
+<a href="#shop">Shop</a><a href="#rituals">Rituals</a><a href="#scents">Scents</a><a href="#story">Our Story</a><a href="#gift">Gift Baskets</a><a href="#wholesale">Wholesale</a><a href="#journal">Blog</a><a href="#contact">Contact</a>
+</nav>
+<button class="iconbtn searchbtn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('search').focus(),600)" aria-label="Search products">⌕</button>
+<button class="iconbtn basketbtn" id="openBasket">Basket <span class="count" id="basketCount">0</span></button>
+</div></header>
+
+<main id="top">
+<!-- HERO : light editorial split, deliberately unlike the original dark centred hero -->
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Small-batch · Plant oils &amp; herbs · Tallahassee, Florida</div>
+<h1>Slow down.<br>Breathe deeply.<br><em>Feel beautiful.</em></h1>
+<p class="lede">Discover handmade soaps, soy candles and self-care essentials, thoughtfully created in small batches for life’s quieter moments.</p>
+<div class="ctas"><a class="btn rust" href="#shop">Shop the collection</a><a class="btn ghost" href="#story">Discover our story</a></div>
+<div class="hero-meta"><div><b>$5–$10</b><span>Everyday pieces</span></div><div><b>10</b><span>Signature scents</span></div><div><b>Free</b><span>Local pickup</span></div></div>
+</div>
+<div class="collage">
+<img class="badge" src="assets/asset-01-7b2aabd84ff1.webp" alt="Soothing Moments badge">
+<div class="arch main"><img src="assets/asset-02-e6b0f231b40d.jpg" alt="Lavender Soy Candle with dried lavender"></div>
+<div class="arch small"><img src="assets/asset-03-b0caee63e4ee.jpg" alt="Hands lathering a handmade green soap bar"></div>
+<div class="price-chip"><b>Lavender Soy Candle</b><span>Our best seller · from $8.00</span></div>
+</div></div></div>
+<div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+<section id="rituals"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">Begin with a ritual</div><h2>Shop by <em>self-care ritual</em></h2></div><p>Seven small shelves, one bench. Choose the moment you need — a slower wash, a lit room, a softer evening.</p></div>
+<div class="rituals" id="ritualGrid"></div>
+</div></section>
+
+<section class="best" id="bestsellers"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">Loved slowly</div><h2>The pieces people<br><em>come back for</em></h2></div><p>Real products, real prices from the Tallahassee bench. Add to your basket here, then check out securely on the original store.</p></div>
+<div class="grid" id="bestGrid"></div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap story-grid">
+<div class="story-imgs reveal"><img src="assets/asset-04-6b4463a19644.jpg" alt="Three handmade bars wrapped in lavender-patterned paper"><img src="assets/asset-05-a81a9a55b44a.jpg" alt="Round handmade soaps with lavender"><img src="assets/asset-06-98fe21953ea0.jpg" alt="Lit soy candle on a wooden slice"></div>
+<div class="reveal"><div class="eyebrow">The art of slow-made self-care</div><h2>Made slowly.<br><em>Made with care.</em></h2>
+<p>Every Soothing Moments In Life soap starts with plant oils and wholesome herbs — olive, coconut and shea butter, oat milk, lavender buds, rose clay. We cold-process each batch by hand and let it cure for weeks, so every bar comes out gentle, rich and kind to skin.</p>
+<p>Our candles burn cleanly on 100% soy wax scented with true essential oils. Sugar scrubs are whipped by hand in 4 oz jars, body creams are made with shea butter, bath bombs fizz with scent and skin-softening oils, and aroma stones release essential oil slowly — no flame, no plug.</p>
+<div class="pillars"><div><b>Small batches</b><span>Poured, cured and cut by hand — never rushed.</span></div><div><b>Natural first</b><span>Plant oils, herbs, soy wax and biodegradable glitter.</span></div><div><b>Personal</b><span>Jim makes it, packs it and replies himself.</span></div></div>
+<div class="ctas"><a class="btn rust" href="#shop">See what’s on the bench</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="#contact">Ask for a custom scent</a></div>
+</div></div></section>
+
+<section class="scents" id="scents"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">Scent discovery</div><h2>Find your <em>quiet scent</em></h2></div><p>Tap a scent to read its character and see the real pieces already made in it. Oatmeal is poured into soaps only.</p></div>
+<div class="scent-layout"><div class="scent-list" id="scentList"></div><div class="scent-panel" id="scentPanel"></div></div>
+</div></section>
+
+<section id="gift"><div class="wrap">
+<div class="gift reveal">
+<img src="assets/asset-07-f6a17de7aec5.jpg" alt="Woven gift basket packed with Soothing Moments soap, candle, scrub and card">
+<div class="gift-copy"><div class="eyebrow">Build your own · $35</div><h2>A gift basket,<br><em>chosen by you</em></h2>
+<p>One of each, and you choose them. The six pieces come to at least $36 at shelf prices, so every basket is a small saving — and at $35 it ships free.</p>
+<ul class="includes"><li><b>Soap</b> · $7 shelf price</li><li><b>Candle</b> · $8–$10</li><li><b>Sugar scrub</b> · $7</li><li><b>Orchid Body Cream</b> · $7</li><li><b>Greeting card</b> · $6</li><li><b>Mesh bag</b> · included</li></ul>
+<div class="builder" id="builder"></div>
+<div class="gift-total"><span>Your basket<br><small>Checkout charges $35 for the set</small></span><b>$35</b></div>
+<button class="btn rust" style="width:100%;margin-top:18px" id="addGift">Add my gift basket</button>
+</div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">Seasonal &amp; limited batches</div><h2>For cooler evenings<br><em>&amp; golden hours</em></h2></div><p>Pumpkin Spice is made for fall — cinnamon and clove, warmly spiced. Seasonal pieces change with the bench, so ask what is curing now.</p></div>
+<div class="season">
+<a class="season-card reveal" href="#contact"><img src="assets/asset-08-11f6a9bd1899.jpg" alt="Five lit soy candles in glass jars"><div><span class="eyebrow" style="color:#f0c9a8">Fall favourite</span><h3>Pumpkin Spice</h3><p>Cinnamon, clove and a little warmth — made for the first cool evening of the year. Ask for it in a soap or candle.</p></div></a>
+<a class="season-card reveal" href="#shop" data-cat-link="Cards"><img src="assets/asset-09-f7da40ca9bd5.jpg" alt="Golden-hour sunset over the ocean"><div><span class="eyebrow" style="color:#f0c9a8">Nature cards · $6</span><h3>Golden hour, bottled</h3><p>Folded, blank inside, with envelope and protective sleeve.</p></div></a>
+</div></div></section>
+
+<section class="best"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">Inside the studio</div><h2>The handmade <em>experience</em></h2></div><p>Pressed, marbled and wrapped by hand. Designs change from batch to batch — none of them stamped out by a machine.</p></div>
+<div class="gallery">
+<figure><img src="assets/asset-10-30f77e206426.jpg" alt="Cream bar with sculpted peony"><figcaption>A peony, carved on top</figcaption></figure>
+<figure><img src="assets/asset-11-037ec44ebdd8.jpg" alt="Candle with dried petals set in wax"><figcaption>Petals set in wax</figcaption></figure>
+<figure><img src="assets/asset-12-1d0273640f1c.jpg" alt="Blue and white bar with carved flower"><figcaption>Carved in relief</figcaption></figure>
+<figure><img src="assets/asset-13-c4d1a2a824a0.jpg" alt="Sunflower greeting card with butterflies"><figcaption>Cards, blank inside</figcaption></figure>
+<figure><img src="assets/asset-14-5418d12eb0a0.jpg" alt="Lit candle in frosted glass"><figcaption>Poured with patience</figcaption></figure>
+<figure><img src="assets/asset-05-a81a9a55b44a.jpg" alt="Round soaps on marble with lavender"><figcaption>Cured for weeks</figcaption></figure>
+</div></div></section>
+
+<section class="custom" id="wholesale"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">Custom orders · Wholesale · Occasions</div><h2>Tell us what you’re<br><em>dreaming of</em></h2></div><p>Wedding favours, a signature home scent, a thank-you that says it properly — or a shelf for your shop, resort or boutique.</p></div>
+<div class="custom-grid">
+<article class="custom-card reveal"><div class="num">01</div><h3>Weddings &amp; favours</h3><p>Candles and soaps in your scent, made in small batches for the people you love most.</p><a class="btn ghost" href="#contact">Start an enquiry</a></article>
+<article class="custom-card reveal"><div class="num">02</div><h3>Personalised gifts</h3><p>Custom scents, gift baskets and cards with your own words inside. One-of-a-kind pieces welcome.</p><a class="btn ghost" href="#gift">Build a basket</a></article>
+<article class="custom-card reveal"><div class="num">03</div><h3>Wholesale shelves</h3><p>Jim Mitchell supplies shops, resorts and boutiques that want something made by hand, not off a line.</p><a class="btn ghost" href="#contact">Ask about carrying our line</a></article>
+</div>
+<div class="quote reveal" style="margin-top:80px"><div class="eyebrow" style="justify-content:center">A note left with an order</div>
+<blockquote>“It smells like a spa, feels like a garden, and lathers like a cloud. You can tell it was made by someone who cared.”</blockquote>
+<cite>— Customer note, Soothing Moments In Life</cite></div>
+</div></section>
+
+<section id="shop"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">The shop · Tallahassee, Florida</div><h2>Everything on<br><em>the bench today</em></h2></div><p>Search, filter by ritual or scent, and sort by price. Shipping is shown at checkout; local pickup is always free.</p></div>
+<div class="shop-tools">
+<input id="search" type="search" placeholder="Search soap, candle, lavender, card…" aria-label="Search products">
+<select id="scentFilter" aria-label="Filter by scent"><option value="">All scents</option></select>
+<select id="sort" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="name">Name A–Z</option></select>
+</div>
+<div class="filters" id="filters"></div>
+<div class="grid" id="shopGrid"></div>
+<div class="empty" id="empty" hidden>No pieces match that search yet. Try “lavender”, or <a href="#contact">ask Jim</a> — a scent we don’t make yet is usually just a conversation away.</div>
+</div></section>
+
+<section class="best" id="journal"><div class="wrap">
+<div class="sec-head reveal"><div><div class="eyebrow">From the studio journal</div><h2>Notes &amp; <em>small-batch things</em></h2></div><p>How to use what we make, what goes into it, and the way it is made.</p></div>
+<div class="journal">
+<a class="post" href="https://soothingmomentsinlife.com/blog/" target="_blank" rel="noopener"><time>December 25, 2026</time><h3>What Are Aroma Stones?</h3><p>How they hold scent, how to refresh one, and how to keep it from marking furniture. Read it →</p></a>
+<a class="post" href="https://soothingmomentsinlife.com/blog/" target="_blank" rel="noopener"><time>December 18, 2026</time><h3>Cold Process Soap Cure Time</h3><p>What the weeks of resting are for, and what they mean for the bar in your hand. Read it →</p></a>
+<a class="post" href="https://soothingmomentsinlife.com/blog/" target="_blank" rel="noopener"><time>December 18, 2026</time><h3>How to Store Handmade Soap</h3><p>Keep a bar dry between uses and store spares cool and dark, and it will hold up well. Read it →</p></a>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-grid">
+<div class="reveal"><div class="eyebrow">Say hello · Tallahassee, Florida</div>
+<h2>Let’s create something<br><em>beautiful together</em></h2>
+<p>Tell us what you’re dreaming of. Whether it’s a bar of soap for your grandmother, candles for a wedding, or cards for a season of thank-yous — we’d love to hear from you.</p>
+<div class="contact-cards">
+<a class="ccard" href="tel:+15074210776"><b>Call us</b><span>(507) 421-0776</span></a>
+<a class="ccard" href="sms:+15074210776"><b>Text us</b><span>Anytime — Jim replies personally</span></a>
+<a class="ccard" href="mailto:jim@soothingmomentsinlife.com"><b>Email</b><span>jim@soothingmomentsinlife.com</span></a>
+<a class="ccard" href="https://soothingmomentsinlife.com/pickup/" target="_blank" rel="noopener"><b>Free pickup</b><span>How pickup works →</span></a>
+</div>
+<div class="pickup"><b class="serif" style="font-size:1.6rem">Free local pickup</b><p style="margin:6px 0">2030 Hollywood Dr, Tallahassee, Florida 32303<br>Available daily from 4 PM to 9 PM — selected and paid at checkout, like any order.</p><a href="https://soothingmomentsinlife.com/pickup/" target="_blank" rel="noopener">Read the pickup guide →</a></div>
+<p style="font-size:.92rem">We make everything in small batches, so some pieces take a few days to rest, cure or dry. Good things take the time they take.</p>
+</div>
+<form class="enquiry reveal" id="enquiryForm">
+<h3>Send an enquiry</h3><p style="color:#666;margin:0">Have a question, a favourite scent or a special occasion in mind? This opens your email to Jim with everything filled in.</p>
+<div class="form-grid">
+<div class="field"><label for="fName">Full name</label><input id="fName" required autocomplete="name" placeholder="Your name"></div>
+<div class="field"><label for="fEmail">Email address</label><input id="fEmail" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+<div class="field"><label for="fPhone">Phone (optional)</label><input id="fPhone" type="tel" autocomplete="tel" placeholder="(555) 000-0000"></div>
+<div class="field"><label for="fType">Enquiry type</label><select id="fType"><option>Product questions</option><option>Custom orders</option><option>Wedding favours</option><option>Gift baskets</option><option>Wholesale enquiries</option><option>Local pickup</option><option>General enquiries</option></select></div>
+<div class="field full"><label for="fMsg">Message</label><textarea id="fMsg" required placeholder="Tell us what you’re dreaming of…"></textarea></div>
+</div>
+<button class="btn rust" style="width:100%;margin-top:20px" type="submit">Send enquiry to Jim</button>
+</form>
+</div></section>
+
+<section class="newsletter"><div class="wrap reveal">
+<img src="assets/asset-01-7b2aabd84ff1.webp" alt="" style="width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto 18px">
+<div class="eyebrow" style="justify-content:center">New batches, first</div>
+<h2>Seasonal scents &amp;<br><em>handmade collections</em></h2>
+<p style="color:#5d6359">Ask to hear when a new batch comes off the bench — no noise, just the good smells.</p>
+<form id="newsForm"><input type="email" required placeholder="Your email address" aria-label="Email address" id="newsEmail"><button class="btn" type="submit">Join the list</button></form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="foot">
+<div><div class="foot-brand"><img src="assets/asset-01-7b2aabd84ff1.webp" alt="Soothing Moments logo"><h3>Soothing Moments<br>In Life ✻</h3></div>
+<p>Natural soaps, soy candles, sugar scrubs, shea body creams, aroma stones, bath bombs and greeting cards, made slowly by hand with plant oils, herbs and a lot of care.</p><p><b>Handmade in Tallahassee, Florida</b></p></div>
+<div><h3>Shop</h3><a href="#shop">All products</a><a href="#rituals">Soaps &amp; candles</a><a href="#gift">Gift baskets — $35</a><a href="#scents">Scents</a><a href="https://soothingmomentsinlife.com/shop/" target="_blank" rel="noopener">Original store &amp; checkout</a></div>
+<div><h3>Explore</h3><a href="#story">Our story</a><a href="#wholesale">Wholesale</a><a href="#journal">Blog</a><a href="https://soothingmomentsinlife.com/pickup/" target="_blank" rel="noopener">Pickup information</a><a href="#contact">Contact</a></div>
+<div><h3>Say hello</h3><a href="tel:+15074210776">(507) 421-0776</a><a href="sms:+15074210776">Text us anytime</a><a href="mailto:jim@soothingmomentsinlife.com">jim@soothingmomentsinlife.com</a>
+<p>Free local pickup<br>2030 Hollywood Dr, Tallahassee, Florida 32303<br>Any day, 4 pm to 9 pm — chosen at checkout</p>
+<p>Shipping is shown at checkout. If something arrives damaged or is not right, text or email within 14 days and we will make it right.</p></div>
+</div>
+<div class="legal"><span>© 2026 Soothing Moments In Life. All rights reserved.</span><span>Premium redesign concept · Original logo, colours &amp; photography preserved</span></div>
+</div></footer>
+
+<div class="drawer-wrap" id="drawerWrap" aria-hidden="true"><div class="scrim" id="scrim"></div>
+<aside class="drawer" aria-label="Shopping basket"><div class="drawer-head"><h3>Your basket</h3><button class="close" id="closeBasket" aria-label="Close basket">×</button></div>
+<div class="basket-items" id="basketItems"></div>
+<div class="drawer-foot"><div class="row"><span>Subtotal</span><b id="subtotal">$0.00</b></div>
+<p class="note">Shipping is shown at checkout. Free local pickup at 2030 Hollywood Dr, Tallahassee — any day, 4–9 pm.</p>
+<a class="btn rust" href="https://soothingmomentsinlife.com/shop/" target="_blank" rel="noopener">Checkout on the original store</a>
+<button class="btn ghost" id="copyBasket" style="width:100%;margin-top:10px">Copy basket list</button></div></aside></div>
+
+<div class="modal-wrap" id="modalWrap"><div class="modal-scrim" id="modalScrim"></div><div class="modal" role="dialog" aria-modal="true"><button class="close" id="closeModal" aria-label="Close product">×</button><div id="modalContent" style="display:contents"></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+var P=[
+{id:1,name:"Lavender & Oat Milk Soap",cat:"Soaps",price:7,img:"assets/asset-15-c263a12f5151.jpg",scent:"Lavender",desc:"A creamy, gentle bar with lavender buds and ground oats folded into every loaf.",url:"https://soothingmomentsinlife.com/shop/1-lavender-oat-milk-soap/"},
+{id:2,name:"Rose Geranium & Clay Soap",cat:"Soaps",price:7,img:"assets/asset-16-f349b09c6877.jpg",scent:"Rose",desc:"A blush-pink bar softened with rose clay and scented with true rose geranium.",url:"https://soothingmomentsinlife.com/shop/2-rose-geranium-clay-soap/"},
+{id:3,name:"Cedar & Sage Soap",cat:"Soaps",price:7,img:"assets/asset-17-c0fd620fde84.jpg",scent:"Cedar",desc:"A grounding bar flecked with dried sage and scented with cedarwood.",url:"https://soothingmomentsinlife.com/shop/3-cedar-sage-soap/"},
+{id:4,name:"Lavender Soy Candle",cat:"Candles",price:8,img:"assets/asset-02-e6b0f231b40d.jpg",scent:"Lavender",hot:1,desc:"Deep lavender-purple soy wax in a frosted glass jar, hand poured in small batches with true lavender. Our best-selling scent.",url:"https://soothingmomentsinlife.com/shop/4-lavender-soy-candle/"},
+{id:5,name:"Eucalyptus Soy Candle",cat:"Candles",price:9,img:"assets/asset-18-60cbf946f1f5.jpg",scent:"Eucalyptus",desc:"Crisp, clean eucalyptus in white soy wax and a clear-glass jar.",url:"https://soothingmomentsinlife.com/shop/5-eucalyptus-soy-candle/"},
+{id:6,name:"Vanilla Soy Candle",cat:"Candles",price:10,img:"assets/asset-19-7811c52742b6.jpg",scent:"Vanilla",desc:"Bright soy wax in a clear glass jar with a wooden lid, hand poured in small batches.",url:"https://soothingmomentsinlife.com/shop/6-amber-vanilla-soy-candle/"},
+{id:10,name:"Little Oat & Lavender Soap",cat:"Soaps",price:7,img:"assets/asset-20-0782129a22ad.jpg",scent:"Lavender",desc:"A petite bar of our signature oat-and-lavender recipe — a perfect guest soap or first bar.",url:"https://soothingmomentsinlife.com/shop/10-little-oat-lavender-soap/"},
+{id:11,name:"Raspberry Fizz Sugar Scrub",cat:"Sugar Scrubs",price:7,img:"assets/asset-21-e9a7b3accd44.jpg",scent:"Raspberry Fizz",desc:"A bright, blush-pink whip of fine sugar and softening oils that polishes skin smooth. 4 oz jar.",url:"https://soothingmomentsinlife.com/shop/11-raspberry-fizz-sugar-scrub/"},
+{id:12,name:"Brown Sugar Scrub",cat:"Sugar Scrubs",price:7,img:"assets/asset-22-981379b40883.jpg",scent:"Brown Sugar",desc:"Warm brown sugar, gently speckled and deeply exfoliating, melting into a soft polish. 4 oz jar.",url:"https://soothingmomentsinlife.com/shop/12-brown-sugar-scrub/"},
+{id:13,name:"Brown Sugar and Coconut Sugar Scrub",cat:"Sugar Scrubs",price:7,img:"assets/asset-23-1104116fe877.jpg",scent:"Brown Sugar & Coconut",desc:"Brown sugar and coconut together in a rich, tan scrub — a slow, conditioning polish. 4 oz jar.",url:"https://soothingmomentsinlife.com/shop/13-brown-sugar-and-coconut-sugar-scrub/"},
+{id:14,name:"Rose Soy Candle",cat:"Candles",price:9,img:"assets/asset-24-058a27bd5b76.jpg",scent:"Rose",desc:"Blush-pink soy wax in a clear glass jar, finished with dried rose petals and a wooden lid.",url:"https://soothingmomentsinlife.com/shop/14-rose-soy-candle/"},
+{id:15,name:"Pine Tar Soap",cat:"Soaps",price:7,img:"assets/asset-25-3da026fc8dd1.jpg",scent:"Pine Tar",desc:"A traditional cleanser made from distilled pine wood that helps calm itchy, flaky skin. 5 oz bar.",url:"https://soothingmomentsinlife.com/shop/15-pine-tar-soap/"},
+{id:16,name:"Chamomile and Lavender Soap",cat:"Soaps",price:7,img:"assets/asset-26-b22f961b9ab5.jpg",scent:"Chamomile and Lavender",desc:"A pale pink bar with a carved floral relief, made with soothing chamomile and true lavender.",url:"https://soothingmomentsinlife.com/shop/16-chamomile-and-lavender-soap/"},
+{id:17,name:"Patchouli Soap",cat:"Soaps",price:7,img:"assets/asset-27-03e87e36aeba.png",scent:"Patchouli",desc:"An oval bar pressed with a honeycomb and a single bee, scented with deep, earthy patchouli.",url:"https://soothingmomentsinlife.com/shop/17-patchouli-soap/"},
+{id:18,name:"Lavender Bath Bomb",cat:"Bath Bombs",price:5,img:"assets/asset-28-e4372c10435b.jpg",scent:"Lavender",desc:"A calm one for the end of the day — true lavender that fizzes, releasing scent, colour and skin-softening oils.",url:"https://soothingmomentsinlife.com/shop/18-lavender-bath-bomb/"},
+{id:19,name:"Jasmine Bath Bomb",cat:"Bath Bombs",price:5,img:"assets/asset-29-8ff945337454.jpg",scent:"Jasmine",desc:"Soft white jasmine in a bath bomb that fizzes and dissolves, releasing scent, colour and softening oils.",url:"https://soothingmomentsinlife.com/shop/19-jasmine-bath-bomb/"},
+{id:20,name:"Aqua Musk Sugar Scrub",cat:"Sugar Scrubs",price:7,img:"assets/asset-30-4ce90d1c0d59.jpg",scent:"Aqua Musk",desc:"A cool, sea-glass blue whip of fine sugar and softening oils, speckled like sea foam. 4 oz jar.",url:"https://soothingmomentsinlife.com/shop/20-aqua-musk-sugar-scrub/"},
+{id:21,name:"Orchid Body Cream",cat:"Body Creams",price:7,img:"assets/asset-31-e3848278ef9b.jpg",scent:"Orchid",desc:"Made with whipped shea butter that deeply moisturises dry skin and reinforces its protective barrier. 4 oz jar.",url:"https://soothingmomentsinlife.com/shop/21-orchid-body-cream/"},
+{id:22,name:"White Jasmine Aroma Stone",cat:"Aroma Stones",price:6,img:"assets/asset-32-19aac24ffb84.jpg",scent:"Jasmine",desc:"A hand-cast aromatherapy stone scented with soft white jasmine. Wooden base shown is display only.",url:"https://soothingmomentsinlife.com/shop/22-white-jasmine-aroma-stone/"},
+{id:23,name:"Aroma Stone Gift Set of 6",cat:"Aroma Stones",price:25,img:"assets/asset-33-219f61f605de.png",scent:"Assorted",desc:"Present a set of 6 beautiful aroma stones to that special person for that romantic occasion. All scents available.",url:"https://soothingmomentsinlife.com/shop/23-aroma-stone-gift-set-of-6/"},
+{id:24,name:"Evening Shimmer",cat:"Greeting Cards",price:6,img:"assets/asset-34-bf8066766909.jpg",scent:"Nature card",desc:"A tall pine silhouetted on a rocky shore at sunset. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/24-evening-shimmer/"},
+{id:25,name:"Rolling Waves",cat:"Greeting Cards",price:6,img:"assets/asset-35-c63cc6f9a27e.jpg",scent:"Nature card",desc:"Golden light on rolling waves at sunset. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/25-rolling-waves/"},
+{id:26,name:"Tiger Lilly",cat:"Greeting Cards",price:6,img:"assets/asset-36-9eaa1d165b8d.jpg",scent:"Nature card",desc:"An orange tiger lily in close-up. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/26-tiger-lilly/"},
+{id:27,name:"Romantic Persuasion",cat:"Greeting Cards",price:6,img:"assets/asset-37-7992aab7abfe.jpg",scent:"Nature card",desc:"Dusty pink roses in sunlight and deep shadow. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/27-romantic-persuasion/"},
+{id:28,name:"Autumn Sunset",cat:"Greeting Cards",price:6,img:"assets/asset-38-87689b372260.jpg",scent:"Nature card",desc:"A low sun burning orange and gold over the ocean. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/28-autumn-sunset/"},
+{id:29,name:"Misty Mountain",cat:"Greeting Cards",price:6,img:"assets/asset-39-2840ba3e6489.jpg",scent:"Nature card",desc:"Autumn leaves before evergreens in a misty valley. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/29-misty-mountain/"},
+{id:30,name:"Springtime Reflections",cat:"Greeting Cards",price:6,img:"assets/asset-40-dd8e8ef22e66.jpg",scent:"Nature card",desc:"A still lake holding the colours of the trees above it. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/30-springtime-reflections/"},
+{id:31,name:"Butterflies in Nature",cat:"Greeting Cards",price:6,img:"assets/asset-13-c4d1a2a824a0.jpg",scent:"Nature card",desc:"A sunflower with two orange-and-black butterflies. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/31-butterflies-in-nature/"},
+{id:32,name:"Autumn Road Trip",cat:"Greeting Cards",price:6,img:"assets/asset-41-3abb501f9709.jpg",scent:"Nature card",desc:"A broad tree in deep red and orange beside a winding road. Folded, blank inside, envelope and sleeve included.",url:"https://soothingmomentsinlife.com/shop/32-autumn-road-trip/"},
+{id:33,name:"Exfoliating Mesh Bag",cat:"Soaps",price:1,img:"assets/asset-42-92c183f04fb8.jpg",scent:"Accessory",desc:"An open-weave mesh bag with drawstring — included free in every gift basket.",url:"https://soothingmomentsinlife.com/shop/33-exfoliating-mesh-bag/"}
+];
+var SCENTS=[
+["Jasmine","Soft, floral","Soft white petals, opened in the evening. Floral without being sweet."],
+["Rose","Garden rose","A true garden rose — the smell of the bush, not the perfume counter."],
+["Lavender","Best seller · Calm & classic","Dried buds and true lavender oil. Calm, clean and quietly familiar — the one most people ask for by name."],
+["Pumpkin Spice","Warm & spiced · Fall","Cinnamon, clove and a little warmth. Made for the first cool evening of the year."],
+["Chamomile","Gentle & herbal","Gentle and herbal, like a cup left to steep a moment too long."],
+["Chamomile and Lavender","Floral & gentle","The two gentlest scents in one bar — soft chamomile under dried lavender buds."],
+["Patchouli","Earthy & grounding","Earthy and grounding, with the deep green of the soil underneath."],
+["Cedar","Cedar & dried sage","Earthy and grounding, flecked with dried sage."],
+["Eucalyptus","Crisp & green","Crisp, clean and green — the one to light while the bath runs."],
+["Oatmeal","Creamy & soothing · Soaps only","Creamy, softly exfoliating and utterly unfussy. Poured into soaps only."]
+];
+var RITUALS=[
+["Handmade Soaps","Soaps","assets/asset-20-0782129a22ad.jpg","$7 a bar","Cold-processed, cured for weeks"],
+["Soy Candles","Candles","assets/asset-02-e6b0f231b40d.jpg","$8–$10","100% soy, hand poured"],
+["Sugar Scrubs","Sugar Scrubs","assets/asset-21-e9a7b3accd44.jpg","$7 · 4 oz jars","Whipped by hand"],
+["Shea Body Creams","Body Creams","assets/asset-31-e3848278ef9b.jpg","$7 · 4 oz jar","For dry skin"],
+["Bath Bombs","Bath Bombs","assets/asset-28-e4372c10435b.jpg","$5 each","Fizz, scent & softening oils"],
+["Aroma Stones","Aroma Stones","assets/asset-32-19aac24ffb84.jpg","From $6","Scent, slowly released"],
+["Greeting Cards","Greeting Cards","assets/asset-41-3abb501f9709.jpg","$6 each","Nature scenes, blank inside"]
+];
+var basket={},activeCat="All",activeScent="Lavender";
+function $(s){return document.querySelector(s)} function money(n){return "$"+n.toFixed(2)}
+function openMail(u){var a=document.createElement("a");a.href=u;document.body.appendChild(a);a.click();a.remove()}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._x);t._x=setTimeout(function(){t.classList.remove("show")},2600)}
+function card(p){return '<article class="card"><button class="ph" onclick="openProduct('+p.id+')" aria-label="View '+p.name+'"><span class="tag'+(p.hot?' hot':'')+'">'+(p.hot?'✻ Best seller':p.cat)+'</span><img loading="lazy" src="'+p.img+'" alt="'+p.name+'"></button><div class="card-body"><div class="scentline">'+p.scent+' · '+p.cat+'</div><h3>'+p.name+'</h3><p>'+p.desc+'</p><div class="card-foot"><span class="price">from '+money(p.price)+'</span><button class="add" onclick="addToBasket('+p.id+')">Add to basket</button></div></div></article>'}
+function renderBest(){$("#bestGrid").innerHTML=[4,1,11,18,21,22].map(function(id){return card(P.find(function(p){return p.id===id}))}).join("")}
+function renderRituals(){$("#ritualGrid").innerHTML=RITUALS.map(function(r){return '<button class="ritual" onclick="filterCat(\''+r[1]+'\')"><img loading="lazy" src="'+r[2]+'" alt="'+r[0]+'"><div><span>'+r[3]+'</span><h3>'+r[0]+'</h3><small>'+r[4]+' →</small></div></button>'}).join("")}
+function cats(){return ["All"].concat(Array.from(new Set(P.map(function(p){return p.cat}))))}
+function renderFilters(){$("#filters").innerHTML=cats().map(function(c){return '<button class="filter'+(c===activeCat?' active':'')+'" onclick="filterCat(\''+c+'\',true)">'+c+'</button>'}).join("")}
+function filterCat(c,stay){activeCat=c;renderFilters();renderShop();if(!stay)document.getElementById("shop").scrollIntoView({behavior:"smooth"})}
+function renderShop(){
+ var q=$("#search").value.toLowerCase(),sf=$("#scentFilter").value,sort=$("#sort").value;
+ var list=P.filter(function(p){return (activeCat==="All"||p.cat===activeCat)&&(!sf||p.scent===sf)&&(!q||(p.name+" "+p.cat+" "+p.scent+" "+p.desc).toLowerCase().includes(q))});
+ if(sort==="low")list.sort(function(a,b){return a.price-b.price}); if(sort==="high")list.sort(function(a,b){return b.price-a.price}); if(sort==="name")list.sort(function(a,b){return a.name.localeCompare(b.name)});
+ $("#shopGrid").innerHTML=list.map(card).join(""); $("#empty").hidden=list.length>0;
+}
+function renderScents(){
+ $("#scentList").innerHTML=SCENTS.map(function(s){return '<button class="scent-btn'+(s[0]===activeScent?' active':'')+'" onclick="pickScent(\''+s[0]+'\')">'+s[0]+'</button>'}).join("");
+ var s=SCENTS.find(function(x){return x[0]===activeScent});
+ var matches=P.filter(function(p){return p.scent===activeScent||(activeScent==="Chamomile"&&p.scent.includes("Chamomile"))||(activeScent==="Oatmeal"&&p.name.includes("Oat"))});
+ $("#scentPanel").innerHTML='<div class="scentline">'+s[1]+'</div><h3>'+s[0]+'</h3><p>'+s[2]+'</p>'+(matches.length?'<div class="mini-products">'+matches.slice(0,6).map(function(p){return '<button class="mini" onclick="openProduct('+p.id+')"><img src="'+p.img+'" alt="'+p.name+'"><div><b>'+p.name+'</b><span>'+money(p.price)+'</span></div></button>'}).join("")+'</div>':'<p><b>Seasonal / made to order.</b> Ask Jim for this scent in a soap or candle.</p><a class="btn rust" href="#contact">Ask for '+s[0]+'</a>');
+}
+function pickScent(s){activeScent=s;renderScents()}
+function renderBuilder(){
+ var groups=[["Choose a soap","Soaps"],["Choose a candle","Candles"],["Choose a sugar scrub","Sugar Scrubs"],["Choose a greeting card","Greeting Cards"]];
+ $("#builder").innerHTML=groups.map(function(g,i){var opts=P.filter(function(p){return p.cat===g[1]&&p.price>1});return '<div><label for="gift'+i+'">'+g[0]+'</label><select id="gift'+i+'">'+opts.map(function(p){return '<option value="'+p.name+'">'+p.name+' — '+money(p.price)+'</option>'}).join("")+'</select></div>'}).join("")+'<p style="margin:4px 0 0;color:#6b5546">Plus Orchid Body Cream and an exfoliating mesh bag, included in every basket.</p>';
+}
+function addToBasket(id,qty){qty=qty||1;var p=P.find(function(x){return x.id===id});basket[id]=(basket[id]||0)+qty;renderBasket();toast(p.name+" added to your basket ✻")}
+function changeQty(key,d){basket[key]+=d;if(basket[key]<=0)delete basket[key];renderBasket()}
+function basketEntries(){return Object.keys(basket).map(function(k){if(k==="gift")return{id:"gift",name:"Build Your Own Gift Basket",price:35,img:"assets/asset-07-f6a17de7aec5.jpg",qty:basket[k],detail:basket.giftDetail||""};var p=P.find(function(x){return x.id==k});return{id:p.id,name:p.name,price:p.price,img:p.img,qty:basket[k]}})}
+function renderBasket(){
+ var e=basketEntries(),count=e.reduce(function(a,x){return a+x.qty},0),total=e.reduce(function(a,x){return a+x.price*x.qty},0);
+ $("#basketCount").textContent=count;$("#subtotal").textContent=money(total);
+ $("#basketItems").innerHTML=e.length?e.map(function(x){return '<div class="bitem"><img src="'+x.img+'" alt=""><div><b>'+x.name+'</b><span>'+money(x.price)+(x.detail?'<br><small>'+x.detail+'</small>':'')+'</span><div class="qty"><button onclick="changeQty(\''+x.id+'\',-1)" aria-label="Decrease">−</button><span>'+x.qty+'</span><button onclick="changeQty(\''+x.id+'\',1)" aria-label="Increase">+</button></div></div><button class="remove" onclick="changeQty(\''+x.id+'\',-999)">Remove</button></div>'}).join(""):'<div class="empty">Your basket is empty — for now.<br><br><button class="btn rust" onclick="closeDrawer();document.getElementById(\'shop\').scrollIntoView({behavior:\'smooth\'})">Browse the shop</button></div>';
+}
+function openDrawer(){$("#drawerWrap").classList.add("open");$("#drawerWrap").setAttribute("aria-hidden","false")}
+function closeDrawer(){$("#drawerWrap").classList.remove("open");$("#drawerWrap").setAttribute("aria-hidden","true")}
+function openProduct(id){
+ var p=P.find(function(x){return x.id===id});var rel=P.filter(function(x){return x.cat===p.cat&&x.id!==p.id}).slice(0,3);
+ $("#modalContent").innerHTML='<img class="main" src="'+p.img+'" alt="'+p.name+'"><div class="modal-copy"><div class="scentline">'+p.cat+' · '+p.scent+'</div><h3>'+p.name+'</h3><p class="price">from '+money(p.price)+'</p><p>'+p.desc+'</p><p><b>Handmade in Tallahassee.</b> Plant oils, herbs and small batches. Shipping is shown at checkout; free local pickup daily 4–9 pm at 2030 Hollywood Dr.</p><div class="qty" style="margin:16px 0"><button onclick="var e=document.getElementById(\'mq\');e.textContent=Math.max(1,+e.textContent-1)">−</button><span id="mq">1</span><button onclick="var e=document.getElementById(\'mq\');e.textContent=+e.textContent+1">+</button></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn rust" onclick="addToBasket('+p.id+',+document.getElementById(\'mq\').textContent);closeModal();openDrawer()">Add to basket</button><a class="btn ghost" href="'+p.url+'" target="_blank" rel="noopener">View on original store</a></div>'+(rel.length?'<h4 class="serif" style="font-size:1.5rem;margin:26px 0 4px">You may also like</h4><div class="related">'+rel.map(function(r){return '<button onclick="openProduct('+r.id+')"><img src="'+r.img+'" alt=""><b style="font-size:.82rem">'+r.name+'</b><br>'+money(r.price)+'</button>'}).join("")+'</div>':'')+'</div>';
+ $("#modalWrap").classList.add("open");
+}
+function closeModal(){$("#modalWrap").classList.remove("open")}
+document.addEventListener("DOMContentLoaded",function(){
+ var words=SCENTS.map(function(s){return s[0]}).concat(["Handmade in Tallahassee"]);var line=words.join(" &nbsp;✻&nbsp; ")+" &nbsp;✻&nbsp; ";
+ $("#marquee").innerHTML=line+line;
+ renderRituals();renderBest();renderFilters();renderScents();renderBuilder();renderBasket();
+ var sf=$("#scentFilter");Array.from(new Set(P.map(function(p){return p.scent}))).sort().forEach(function(s){var o=document.createElement("option");o.value=s;o.textContent=s;sf.appendChild(o)});
+ renderShop();
+ ["search","scentFilter","sort"].forEach(function(id){document.getElementById(id).addEventListener("input",renderShop)});
+ $("#burger").onclick=function(){$("#links").classList.toggle("open")};
+ document.querySelectorAll("#links a").forEach(function(a){a.onclick=function(){$("#links").classList.remove("open")}});
+ $("#openBasket").onclick=openDrawer;$("#closeBasket").onclick=closeDrawer;$("#scrim").onclick=closeDrawer;
+ $("#closeModal").onclick=closeModal;$("#modalScrim").onclick=closeModal;
+ document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeDrawer();closeModal()}});
+ $("#addGift").onclick=function(){var picks=[0,1,2,3].map(function(i){return document.getElementById("gift"+i).value});basket.gift=(basket.gift||0)+1;basket.giftDetail=picks.join(" · ")+" · Orchid Body Cream · Mesh bag";renderBasket();openDrawer();toast("Your $35 gift basket was added ✻")};
+ $("#copyBasket").onclick=function(){var e=basketEntries();var txt=e.length?e.map(function(x){return x.qty+" × "+x.name+" — "+money(x.price*x.qty)}).join("\n")+"\nSubtotal: "+$("#subtotal").textContent:"Basket is empty";if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){toast("Basket list copied")});else toast(txt)};
+ $("#enquiryForm").onsubmit=function(e){e.preventDefault();var body="Name: "+$("#fName").value+"\nEmail: "+$("#fEmail").value+"\nPhone: "+($("#fPhone").value||"—")+"\nEnquiry: "+$("#fType").value+"\n\n"+$("#fMsg").value;openMail("mailto:jim@soothingmomentsinlife.com?subject="+encodeURIComponent($("#fType").value+" — Soothing Moments enquiry")+"&body="+encodeURIComponent(body));toast("Opening your email to Jim…")};
+ $("#newsForm").onsubmit=function(e){e.preventDefault();openMail("mailto:jim@soothingmomentsinlife.com?subject="+encodeURIComponent("Please add me to new-batch updates")+"&body="+encodeURIComponent("Hello Jim,\n\nPlease add "+$("#newsEmail").value+" to updates about new products and seasonal scents.\n\nThank you!"));toast("Opening your email…")};
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add("in")})},{threshold:.12});
+ document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+});
+</script></body></html>
