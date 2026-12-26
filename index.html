@@ -496,4 +496,12 @@ document.addEventListener("DOMContentLoaded",function(){
  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add("in")})},{threshold:.12});
  document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
 });
+</script><script>
+(function(){var cache={};
+function load(src){if(!cache[src]){cache[src]=fetch(src+'.b64').then(function(r){return r.text()}).then(function(t){var bin=atob(t.trim());var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var type=src.endsWith('.webp')?'image/webp':src.endsWith('.png')?'image/png':'image/jpeg';return URL.createObjectURL(new Blob([bytes],{type:type}))}).catch(function(){return src})}return cache[src]}
+function fix(img){var src=img.getAttribute('src');if(src&&src.indexOf('assets/')===0){img.removeAttribute('src');load(src).then(function(u){img.src=u})}}
+function scan(root){if(root.tagName==='IMG')fix(root);if(root.querySelectorAll)root.querySelectorAll('img').forEach(fix)}
+scan(document);
+new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1)scan(n)})})}).observe(document.documentElement,{childList:true,subtree:true});
+})();
 </script></body></html>
